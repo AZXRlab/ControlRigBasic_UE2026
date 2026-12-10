@@ -11,3 +11,8 @@ Saved/
 *.VC.db
 *.opensdf
 *.sdf
+Content/*
+!Content/Cinematics/
+!Content/Cinematics/**
+!Content/Maps/
+!Content/Maps/**
